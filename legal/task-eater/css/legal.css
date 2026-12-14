@@ -41,6 +41,7 @@ body {
 a {
   color: var(--color-accent-readable);
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
 a:hover {
