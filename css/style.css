@@ -858,3 +858,14 @@ main > .container {
     justify-content: center;
   }
 }
+
+.policy-body h2 {
+  margin-top: 32px;
+  margin-bottom: 12px;
+}
+
+.policy-body p a,
+.policy-body li a {
+  text-decoration: underline;
+}
+
